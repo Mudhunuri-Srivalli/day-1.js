@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Insertion Example</title>
+</head>
+<body>
+  <h1>JavaScript Insertion Example</h1>
+
+  
+  <button onclick="alert('Hello from Inline JavaScript!')">Click Me</button>
+
+  
+  <script>
+    console.log("Hello from Internal JavaScript!");
+    document.write("<p>This message is from internal JavaScript.</p>");
+  </script>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Variables in JavaScript</title>
+</head>
+<body>
+  <h1>Variables Example</h1>
+  <div id="info"></div>
+
+  <script>
+    // Declaring variables
+    var name = "Valli";
+    let age = 22;
+    const city = "Hyderabad";
+
+    // Updating one variable
+    age = 23; // updated age
+
+    // Display values in console
+    console.log("Name:", name);
+    console.log("Age:", age);
+    console.log("City:", city);
+
+    // Display values in HTML
+    document.getElementById("info").innerHTML = `
+      <p><strong>Name:</strong> ${name}</p>
+      <p><strong>Age:</strong> ${age}</p>
+      <p><strong>City:</strong> ${city}</p>
+    `;
+  </script>
+</body>
+</html>
+
